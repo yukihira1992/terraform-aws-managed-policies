@@ -1647,3 +1647,9 @@ data "aws_iam_policy" "ec2_full_access" {
 | AmazonSageMakerAIKnowledgeBaseEvaluationAccess | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AmazonSageMakerAIKnowledgeBaseEvaluationAccess |
 | AmazonSageMakerAIPromptOptimizationAccess | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AmazonSageMakerAIPromptOptimizationAccess |
 | AmazonSageMakerAIUnifiedEvaluationAccess | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AmazonSageMakerAIUnifiedEvaluationAccess |
+| AWSBackupServiceRolePolicyForBackupAppliance | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/service-role/AWSBackupServiceRolePolicyForBackupAppliance |
+| AmazonSageMakerAICoreAccess | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AmazonSageMakerAICoreAccess |
+| AmazonSageMakerAIModelMonitoringAccess | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AmazonSageMakerAIModelMonitoringAccess |
+| SSEConnectServiceRolePolicy | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/aws-service-role/SSEConnectServiceRolePolicy |
+| AWSCertificateManagerInventoryReadOnlyAccess | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AWSCertificateManagerInventoryReadOnlyAccess |
+| AWSCertificateManagerInventoryFullAccess | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AWSCertificateManagerInventoryFullAccess |

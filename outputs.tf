@@ -8153,3 +8153,33 @@ output "AmazonSageMakerAIUnifiedEvaluationAccess" {
   description = "https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AmazonSageMakerAIUnifiedEvaluationAccess"
 }
 
+output "AWSBackupServiceRolePolicyForBackupAppliance" {
+  value       = "arn:aws:iam::aws:policy/service-role/AWSBackupServiceRolePolicyForBackupAppliance"
+  description = "https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/service-role/AWSBackupServiceRolePolicyForBackupAppliance"
+}
+
+output "AmazonSageMakerAICoreAccess" {
+  value       = "arn:aws:iam::aws:policy/AmazonSageMakerAICoreAccess"
+  description = "https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AmazonSageMakerAICoreAccess"
+}
+
+output "AmazonSageMakerAIModelMonitoringAccess" {
+  value       = "arn:aws:iam::aws:policy/AmazonSageMakerAIModelMonitoringAccess"
+  description = "https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AmazonSageMakerAIModelMonitoringAccess"
+}
+
+output "SSEConnectServiceRolePolicy" {
+  value       = "arn:aws:iam::aws:policy/aws-service-role/SSEConnectServiceRolePolicy"
+  description = "https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/aws-service-role/SSEConnectServiceRolePolicy"
+}
+
+output "AWSCertificateManagerInventoryReadOnlyAccess" {
+  value       = "arn:aws:iam::aws:policy/AWSCertificateManagerInventoryReadOnlyAccess"
+  description = "https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AWSCertificateManagerInventoryReadOnlyAccess"
+}
+
+output "AWSCertificateManagerInventoryFullAccess" {
+  value       = "arn:aws:iam::aws:policy/AWSCertificateManagerInventoryFullAccess"
+  description = "https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AWSCertificateManagerInventoryFullAccess"
+}
+
