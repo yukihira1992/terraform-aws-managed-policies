@@ -8183,3 +8183,38 @@ output "AWSCertificateManagerInventoryFullAccess" {
   description = "https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AWSCertificateManagerInventoryFullAccess"
 }
 
+output "AmazonElasticFileSystemEndpointClientReadWriteAccess" {
+  value       = "arn:aws:iam::aws:policy/AmazonElasticFileSystemEndpointClientReadWriteAccess"
+  description = "https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AmazonElasticFileSystemEndpointClientReadWriteAccess"
+}
+
+output "AmazonS3FilesEndpointClientFullAccess" {
+  value       = "arn:aws:iam::aws:policy/AmazonS3FilesEndpointClientFullAccess"
+  description = "https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AmazonS3FilesEndpointClientFullAccess"
+}
+
+output "AmazonS3FilesEndpointClientReadWriteAccess" {
+  value       = "arn:aws:iam::aws:policy/AmazonS3FilesEndpointClientReadWriteAccess"
+  description = "https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AmazonS3FilesEndpointClientReadWriteAccess"
+}
+
+output "AmazonElasticFileSystemEndpointClientReadOnlyAccess" {
+  value       = "arn:aws:iam::aws:policy/AmazonElasticFileSystemEndpointClientReadOnlyAccess"
+  description = "https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AmazonElasticFileSystemEndpointClientReadOnlyAccess"
+}
+
+output "AmazonElasticFileSystemEndpointClientFullAccess" {
+  value       = "arn:aws:iam::aws:policy/AmazonElasticFileSystemEndpointClientFullAccess"
+  description = "https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AmazonElasticFileSystemEndpointClientFullAccess"
+}
+
+output "AmazonS3FilesEndpointClientReadOnlyAccess" {
+  value       = "arn:aws:iam::aws:policy/AmazonS3FilesEndpointClientReadOnlyAccess"
+  description = "https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AmazonS3FilesEndpointClientReadOnlyAccess"
+}
+
+output "IAMCredentialBrokerFullAccess" {
+  value       = "arn:aws:iam::aws:policy/IAMCredentialBrokerFullAccess"
+  description = "https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/IAMCredentialBrokerFullAccess"
+}
+

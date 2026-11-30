@@ -1653,3 +1653,10 @@ data "aws_iam_policy" "ec2_full_access" {
 | SSEConnectServiceRolePolicy | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/aws-service-role/SSEConnectServiceRolePolicy |
 | AWSCertificateManagerInventoryReadOnlyAccess | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AWSCertificateManagerInventoryReadOnlyAccess |
 | AWSCertificateManagerInventoryFullAccess | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AWSCertificateManagerInventoryFullAccess |
+| AmazonElasticFileSystemEndpointClientReadWriteAccess | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AmazonElasticFileSystemEndpointClientReadWriteAccess |
+| AmazonS3FilesEndpointClientFullAccess | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AmazonS3FilesEndpointClientFullAccess |
+| AmazonS3FilesEndpointClientReadWriteAccess | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AmazonS3FilesEndpointClientReadWriteAccess |
+| AmazonElasticFileSystemEndpointClientReadOnlyAccess | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AmazonElasticFileSystemEndpointClientReadOnlyAccess |
+| AmazonElasticFileSystemEndpointClientFullAccess | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AmazonElasticFileSystemEndpointClientFullAccess |
+| AmazonS3FilesEndpointClientReadOnlyAccess | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AmazonS3FilesEndpointClientReadOnlyAccess |
+| IAMCredentialBrokerFullAccess | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/IAMCredentialBrokerFullAccess |
