@@ -8218,3 +8218,13 @@ output "IAMCredentialBrokerFullAccess" {
   description = "https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/IAMCredentialBrokerFullAccess"
 }
 
+output "AWSGlueCatalogSyncServiceRole" {
+  value       = "arn:aws:iam::aws:policy/service-role/AWSGlueCatalogSyncServiceRole"
+  description = "https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/service-role/AWSGlueCatalogSyncServiceRole"
+}
+
+output "AWSPaymentsManagerServiceRolePolicy" {
+  value       = "arn:aws:iam::aws:policy/service-role/AWSPaymentsManagerServiceRolePolicy"
+  description = "https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/service-role/AWSPaymentsManagerServiceRolePolicy"
+}
+

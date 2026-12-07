@@ -1660,3 +1660,5 @@ data "aws_iam_policy" "ec2_full_access" {
 | AmazonElasticFileSystemEndpointClientFullAccess | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AmazonElasticFileSystemEndpointClientFullAccess |
 | AmazonS3FilesEndpointClientReadOnlyAccess | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AmazonS3FilesEndpointClientReadOnlyAccess |
 | IAMCredentialBrokerFullAccess | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/IAMCredentialBrokerFullAccess |
+| AWSGlueCatalogSyncServiceRole | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/service-role/AWSGlueCatalogSyncServiceRole |
+| AWSPaymentsManagerServiceRolePolicy | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/service-role/AWSPaymentsManagerServiceRolePolicy |
