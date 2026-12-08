@@ -8228,3 +8228,8 @@ output "AWSPaymentsManagerServiceRolePolicy" {
   description = "https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/service-role/AWSPaymentsManagerServiceRolePolicy"
 }
 
+output "AWSEC2OrganizationsServiceRolePolicy" {
+  value       = "arn:aws:iam::aws:policy/aws-service-role/AWSEC2OrganizationsServiceRolePolicy"
+  description = "https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/aws-service-role/AWSEC2OrganizationsServiceRolePolicy"
+}
+
