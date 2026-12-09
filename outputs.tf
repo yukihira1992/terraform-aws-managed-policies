@@ -8233,3 +8233,8 @@ output "AWSEC2OrganizationsServiceRolePolicy" {
   description = "https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/aws-service-role/AWSEC2OrganizationsServiceRolePolicy"
 }
 
+output "AWSElasticLoadBalancingProxyBasicRole" {
+  value       = "arn:aws:iam::aws:policy/AWSElasticLoadBalancingProxyBasicRole"
+  description = "https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AWSElasticLoadBalancingProxyBasicRole"
+}
+
