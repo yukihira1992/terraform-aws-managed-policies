@@ -1664,3 +1664,4 @@ data "aws_iam_policy" "ec2_full_access" {
 | AWSPaymentsManagerServiceRolePolicy | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/service-role/AWSPaymentsManagerServiceRolePolicy |
 | AWSEC2OrganizationsServiceRolePolicy | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/aws-service-role/AWSEC2OrganizationsServiceRolePolicy |
 | AWSElasticLoadBalancingProxyBasicRole | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AWSElasticLoadBalancingProxyBasicRole |
+| AWSMarketplaceStorefrontBuyerServiceRolePolicy | https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontBuyerServiceRolePolicy |

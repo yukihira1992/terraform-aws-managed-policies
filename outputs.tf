@@ -8238,3 +8238,8 @@ output "AWSElasticLoadBalancingProxyBasicRole" {
   description = "https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/AWSElasticLoadBalancingProxyBasicRole"
 }
 
+output "AWSMarketplaceStorefrontBuyerServiceRolePolicy" {
+  value       = "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontBuyerServiceRolePolicy"
+  description = "https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontBuyerServiceRolePolicy"
+}
+
