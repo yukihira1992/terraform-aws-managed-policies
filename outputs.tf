@@ -8243,3 +8243,8 @@ output "GlacierUsageMetricsServiceRolePolicy" {
   description = "https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/aws-service-role/GlacierUsageMetricsServiceRolePolicy"
 }
 
+output "AWSMarketplaceStorefrontSellerServiceRolePolicy" {
+  value       = "arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
+  description = "https://console.aws.amazon.com/iam/home?#/policies/arn:aws:iam::aws:policy/aws-service-role/AWSMarketplaceStorefrontSellerServiceRolePolicy"
+}
+
